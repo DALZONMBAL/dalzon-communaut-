@@ -198,6 +198,5 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isInte
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 if('serviceWorker' in navigator && location.protocol==='https:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(err=>console.warn('PWA non activée',err)));}
 </script>
-<script src="./dalzon-assistant.js?v=2" data-site="dalzon-foundation" defer></script>
 </body>
 </html>
