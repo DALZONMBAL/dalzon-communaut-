@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#071426">
+<meta name="theme-color" content="#f4f8fc">
 <meta name="description" content="DALZON COMMUNAUTÉ — une branche de DALZON ENTREPRISE engagée pour la solidarité, l'éducation et l'accompagnement des enfants et des communautés vulnérables.">
 <meta property="og:title" content="DALZON COMMUNAUTÉ | Agir ensemble, construire l'avenir">
 <meta property="og:description" content="Solidarité, dignité et opportunités pour chaque communauté.">
@@ -28,6 +28,48 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#061222}.foote
 @media(max-width:850px){.links{display:none;position:absolute;top:78px;left:0;right:0;padding:20px 25px 25px;background:#08192b;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.links.open{display:flex}.navcta{display:none}.menu{display:block}.hero-grid{grid-template-columns:1fr;gap:15px;padding:75px 0 55px}.hero{min-height:auto}.visual{min-height:360px}.orbit{width:320px}.intro-grid,.mission-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:repeat(2,1fr)}.values-band .cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.container{width:min(100% - 34px,var(--max))}.nav{height:70px}.links{top:70px}.hero-grid{padding-top:62px}.hero p{font-size:15px}.visual{min-height:310px}.orbit{width:270px}.core{width:145px;height:145px;border-radius:34px}.core i{font-size:34px}.float{font-size:10px;padding:10px 12px}.f1{top:20px}.f2{bottom:45px}.f3{bottom:8px}section{padding:72px 0}.cards,.projects,.values-band .cards{grid-template-columns:1fr}.card{min-height:unset}.values{grid-template-columns:1fr}.intro-art{min-height:260px}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== THEME CLAIR OFFICIEL DALZON COMMUNAUTÉ ===== */
+:root{--bg:#f4f8fc;--bg2:#eaf3fb;--panel:#ffffff;--sky:#087fc4;--cyan:#075f99;--white:#10243a;--muted:#5e7185;--line:rgba(18,75,115,.14)}
+body{background:#f4f8fc!important;color:#10243a!important}
+header{background:rgba(255,255,255,.9)!important;border-bottom:1px solid #dce8f2!important;box-shadow:0 8px 30px rgba(24,65,100,.08)}
+.links{color:#425a70}.links a{color:#425a70}.links a:hover{color:#087fc4}
+.hero{background:radial-gradient(ellipse at 78% 25%,#b9e5ff 0,transparent 43%),linear-gradient(115deg,#f8fbff 10%,#edf6fd 60%,#e4f2fc)!important}
+.hero:before{border-color:#1689c51c;box-shadow:0 0 0 55px #1689c508,0 0 0 110px #1689c505}
+.hero:after{opacity:.08}
+.hero p,.section-head p,.intro-copy p,.mission p,.card p,.project-body p,.contact-info p,.contact-panel p{color:#5e7185!important}
+.eyebrow{color:#087fc4}
+.gradient{background:linear-gradient(100deg,#123b5b 10%,#087fc4 78%);color:transparent;background-clip:text}
+.btn,.navcta{background:linear-gradient(135deg,#087fc4,#39b6f3);color:#fff;box-shadow:0 8px 25px #087fc425}
+.btn.secondary{background:#fff;color:#145174;border:1px solid #b9d8ec;box-shadow:none}
+.hero-note{color:#60778d}
+.float{background:rgba(255,255,255,.94);border-color:#c5dfef;color:#24445f;box-shadow:0 12px 35px #24445f14}
+.core{background:linear-gradient(145deg,#fff,#e4f4ff);border-color:#a9d7f0;box-shadow:0 25px 80px #17496b16,0 0 55px #42baff20}
+.core i,.iconbox i,.mission-item i,.contact-line i{color:#087fc4}
+.orbit{border-color:#75bce044;box-shadow:0 0 90px #1a8bd510,inset 0 0 70px #1a8bd510}
+.orbit:before,.orbit:after{border-color:#75bce044}
+.intro,.values-band{background:#edf5fb!important}
+.intro-art{background:radial-gradient(circle at 50% 40%,#c5e9fc 0,#e4f3fc 42%,#f4f9fd 78%);border-color:#d6e7f2}
+.intro-art:before{border-color:#62add044;box-shadow:0 0 0 35px #62add00c,0 0 0 70px #62add008}
+.intro-art i{color:#1688c5;filter:drop-shadow(0 0 20px #65caff44)}
+.value,.card,.project,.contact-panel{background:#fff!important;border-color:#dce8f1!important;box-shadow:0 12px 35px rgba(26,69,105,.055)}
+.card:hover{border-color:#8fc9e8!important;box-shadow:0 20px 45px rgba(26,69,105,.1)}
+.iconbox{background:#e8f5fc;border-color:#c7e4f4;color:#087fc4}
+.mission{background:linear-gradient(120deg,#eaf5fc,#f6faff)!important;border-color:#dce8f1}
+.mission-item{background:#fff;border-color:#dce8f1}
+.project-cover{background:radial-gradient(circle at 50% 35%,#c6e9fb,#e7f4fc 60%,#f5faff)}
+.project-cover i{color:#1688c5;filter:drop-shadow(0 0 18px #66caff55)}
+.project-cover span{background:#fff;color:#246087;border-color:#c9e4f3}
+.project-body small{color:#087fc4}
+.cta{background:radial-gradient(ellipse at 50% 0%,#c4e8fa 0,#eaf5fc 45%,#f6faff 90%)!important;border-color:#dce8f1}
+.cta p{color:#526c82}
+.contact-line{color:#27465f}
+.contact-line i{background:#e7f5fc;border-color:#c7e4f4}
+footer{background:#eaf3f9!important;border-color:#d8e6f0!important}
+.footer-row p,.footer-links{color:#5e7185}
+.menu{color:#173a55;border-color:#d3e3ee}
+@media(max-width:850px){.links{background:#fff!important;border-bottom-color:#dce8f1!important}}
+
 </style>
 </head>
 <body>
