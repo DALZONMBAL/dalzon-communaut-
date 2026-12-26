@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f4f8fc">
+<meta name="theme-color" content="#07111f">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="apple-touch-icon" href="./icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="DALZON COMMUNAUTÉ — une branche de DALZON ENTREPRISE engagée pour la solidarité, l'éducation et l'accompagnement des enfants et des communautés vulnérables.">
 <meta property="og:title" content="DALZON COMMUNAUTÉ | Agir ensemble, construire l'avenir">
 <meta property="og:description" content="Solidarité, dignité et opportunités pour chaque communauté.">
@@ -69,6 +74,30 @@ footer{background:#eaf3f9!important;border-color:#d8e6f0!important}
 .footer-row p,.footer-links{color:#5e7185}
 .menu{color:#173a55;border-color:#d3e3ee}
 @media(max-width:850px){.links{background:#fff!important;border-bottom-color:#dce8f1!important}}
+
+
+/* DALZON APP SYSTEM — bleu nuit, cyan et verre */
+:root{--bg:#07111f;--bg2:#0b1d30;--panel:#10243a;--sky:#38bdf8;--cyan:#a5f3fc;--white:#f0f9ff;--muted:#9bb6cc;--line:rgba(148,210,245,.16)}
+html{scroll-padding-top:88px}body{background:radial-gradient(ellipse at 12% 0%,rgba(14,165,233,.19),transparent 42%),radial-gradient(ellipse at 100% 75%,rgba(8,145,178,.12),transparent 38%),#07111f!important;color:#f0f9ff!important;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+header{background:rgba(7,17,31,.82)!important;border-bottom:1px solid rgba(125,211,252,.16)!important;box-shadow:0 12px 38px rgba(0,0,0,.22)!important}
+.brandmark{background:linear-gradient(145deg,#b7f3ff,#38bdf8 60%,#0284c7)!important;color:#062039!important;box-shadow:0 8px 30px rgba(56,189,248,.32)!important}
+.links,.links a{color:#c6dced!important}.links a:hover{color:#7dd3fc!important}
+.hero{background:radial-gradient(ellipse at 78% 25%,rgba(14,116,144,.25),transparent 43%),linear-gradient(115deg,#071426 10%,#0a1c31 60%,#0b2942)!important}
+.hero:before{border-color:#7dd3fc22!important;box-shadow:0 0 0 55px #7dd3fc08,0 0 0 110px #7dd3fc05!important}
+.hero p,.intro-copy p,.section-head p,.card p,.contact-panel p{color:#b1c7d9!important}
+.gradient{background:linear-gradient(100deg,#fff 10%,#7dd3fc 75%)!important;color:transparent!important;background-clip:text!important}
+.card,.value,.contact-panel,.intro-art,.values-band,.project{background:linear-gradient(145deg,rgba(16,39,62,.9),rgba(8,26,44,.94))!important;border:1px solid rgba(125,211,252,.16)!important;color:#f0f9ff!important;box-shadow:0 16px 42px rgba(0,0,0,.22)!important}
+.card h3,.contact-panel h3,.intro-copy h2,.section-head h2{color:#f0f9ff!important}
+.eyebrow,.section-kicker,.card i,.value i{color:#7dd3fc!important}
+.btn,.navcta{background:linear-gradient(135deg,#a5f3fc,#38bdf8 58%,#0284c7)!important;color:#062039!important;border:0!important;box-shadow:0 9px 30px rgba(56,189,248,.2)!important}
+.btn.secondary{background:rgba(12,39,61,.6)!important;color:#dff6ff!important;border:1px solid rgba(125,211,252,.35)!important;box-shadow:none!important}
+footer{background:#050e19!important;border-top:1px solid rgba(125,211,252,.12)!important}.footer-row p,.footer-links{color:#9bb6cc!important}
+.bottom-app-nav{position:fixed;z-index:80;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(680px,calc(100% - 20px));display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:8px;border:1px solid rgba(125,211,252,.2);border-radius:23px;background:rgba(6,20,35,.9);box-shadow:0 14px 44px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.07);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px)}
+.bottom-app-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:48px;border-radius:15px;color:#a9c6da;font-size:10px;font-weight:700}
+.bottom-app-nav a i{font-size:17px;color:#7dd3fc}.bottom-app-nav a:active,.bottom-app-nav a:hover{background:rgba(56,189,248,.15);color:#fff}
+@media(max-width:850px){.links{background:#08192b!important;border-bottom:1px solid rgba(125,211,252,.16)!important}.navcta{display:none!important}}
+@media(max-width:560px){.container{width:calc(100% - 30px)}.bottom-app-nav{width:calc(100% - 18px)}.bottom-app-nav a{font-size:9px}.footer-row{padding-bottom:100px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
 
 </style>
 </head>
@@ -159,6 +188,7 @@ footer{background:#eaf3f9!important;border-color:#d8e6f0!important}
 </section>
 </main>
 <footer><div class="container footer-row"><a class="brand" href="#accueil"><span class="brandmark"><i class="fa-solid fa-hands-holding-child"></i></span><span>DALZON<small>COMMUNAUTÉ</small></span></a><p>© <span id="year"></span> DALZON COMMUNAUTÉ. Une branche de DALZON ENTREPRISE.</p><div class="footer-links"><a href="#apropos">À propos</a><a href="#engagements">Engagements</a><a href="#contact">Contact</a><a href="https://dalzonentreprise.dalzonshule.com/" target="_blank" rel="noopener">DALZON ENTREPRISE</a></div></div></footer>
+<nav class="bottom-app-nav" aria-label="Navigation rapide"><a href="#accueil"><i class="fa-solid fa-house"></i><span>Accueil</span></a><a href="#apropos"><i class="fa-solid fa-circle-info"></i><span>À propos</span></a><a href="#actions"><i class="fa-solid fa-hand-holding-heart"></i><span>Actions</span></a><a href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a></nav>
 <script>
 const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.innerHTML=open?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>'});
@@ -166,6 +196,7 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classLi
 document.getElementById('year').textContent=new Date().getFullYear();
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+if('serviceWorker' in navigator && location.protocol==='https:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(err=>console.warn('PWA non activée',err)));}
 </script>
 </body>
 </html>
