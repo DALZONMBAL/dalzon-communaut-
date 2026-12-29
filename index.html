@@ -99,6 +99,20 @@ footer{background:#050e19!important;border-top:1px solid rgba(125,211,252,.12)!i
 @media(max-width:560px){.container{width:calc(100% - 30px)}.bottom-app-nav{width:calc(100% - 18px)}.bottom-app-nav a{font-size:9px}.footer-row{padding-bottom:100px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
 
+
+/* Mise en valeur de la formation BSAFE du fondateur */
+.founder-training{background:linear-gradient(125deg,#081a2d,#0d2c47);border-block:1px solid rgba(125,211,252,.18)}
+.training-card{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:34px;border:1px solid rgba(125,211,252,.25);border-radius:25px;background:linear-gradient(145deg,rgba(19,53,80,.9),rgba(8,26,44,.96));box-shadow:0 20px 55px rgba(0,0,0,.2)}
+.training-mark{width:94px;height:94px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,#b7f3ff,#38bdf8);color:#062039;font-size:38px;box-shadow:0 12px 35px rgba(56,189,248,.22)}
+.training-tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:50px;border:1px solid rgba(125,211,252,.3);background:rgba(56,189,248,.1);color:#a5e5ff;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.training-card h2{font-size:clamp(27px,4vw,39px);margin:15px 0 10px;letter-spacing:-.035em;color:#f0f9ff}
+.training-card p{max-width:720px;color:#b1c7d9;margin:0}
+.training-meta{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:20px;color:#d5eafa;font-size:12px}
+.training-meta span{display:inline-flex;align-items:center;gap:8px}
+.training-meta i{color:#7dd3fc}
+.training-disclaimer{font-size:11px!important;color:#91aabd!important;margin-top:18px!important}
+@media(max-width:650px){.training-card{grid-template-columns:1fr;padding:25px}.training-mark{width:70px;height:70px;border-radius:19px;font-size:29px}}
+
 </style>
 </head>
 <body>
@@ -167,6 +181,26 @@ footer{background:#050e19!important;border-top:1px solid rgba(125,211,252,.12)!i
   </div>
  </div>
 </section>
+
+<section class="founder-training" id="formation-fondateur">
+ <div class="container">
+  <div class="training-card reveal">
+   <div>
+    <span class="training-tag"><i class="fa-solid fa-award"></i> Formation du fondateur</span>
+    <h2>La sécurité et la responsabilité font partie de notre engagement.</h2>
+    <p>Salomon M’BAL, fondateur de DALZON COMMUNAUTÉ, a suivi et réussi la formation <strong>BSAFE</strong> du <strong>United Nations Department of Safety and Security (UNDSS)</strong>, consacrée à la sensibilisation à la sécurité dans le contexte des Nations Unies.</p>
+    <div class="training-meta">
+     <span><i class="fa-solid fa-certificate"></i> Certificat de réussite BSAFE</span>
+     <span><i class="fa-solid fa-calendar-check"></i> 29 décembre 2026</span>
+     <span><i class="fa-solid fa-user-check"></i> Salomon M’BAL — Fondateur</span>
+    </div>
+    <p class="training-disclaimer">Cette formation est une réussite personnelle du fondateur. Elle ne constitue pas une accréditation, un partenariat ou une certification de DALZON COMMUNAUTÉ par l’ONU ou l’UNDSS.</p>
+   </div>
+   <div class="training-mark" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+  </div>
+ </div>
+</section>
+
 <section class="values-band">
  <div class="container"><div class="section-head reveal"><span class="eyebrow">Ce qui nous guide</span><h2>Nos valeurs fondamentales.</h2></div><div class="cards">
   <article class="card reveal"><div class="iconbox"><i class="fa-solid fa-heart"></i></div><h3>Humanité</h3><p>Chaque personne mérite considération et respect.</p></article>
